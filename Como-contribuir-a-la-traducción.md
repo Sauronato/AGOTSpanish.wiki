@@ -8,7 +8,8 @@ Primero, debes hacer un fork del repositorio en tu cuenta de GitHub. Para ello, 
 
 1. Abre el repositorio en GitHub.
 2. Haz clic en el botón "Fork" en la esquina superior derecha de la página.
-3. Selecciona tu cuenta de GitHub como destino del fork.
+3. Revisa que la rama de la cual realizas el fork sea `prod`
+4. Selecciona tu cuenta de GitHub como destino del fork.
 
 ¡Listo! Ahora tienes una copia del repositorio en tu cuenta de GitHub.
 
