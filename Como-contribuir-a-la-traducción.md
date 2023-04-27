@@ -38,7 +38,7 @@ Una vez que tienes una copia del repositorio en tu máquina local, puedes realiz
 
 Esperamos que esta guía te haya sido útil para contribuir al repositorio. ¡Gracias por tu ayuda! Si tienes alguna pregunta, no dudes en preguntarnos.
 
-###Enlaces de ayuda
+##Enlaces de ayuda
 
 Si necesitas ayuda a la hora de conocer como funciona la estructura que siguen los archivos de traducción del mod puedes consultar estos enlaces:
 * [Guía Traducciones de CK3](https://ck3.paradoxwikis.com/Localization)
