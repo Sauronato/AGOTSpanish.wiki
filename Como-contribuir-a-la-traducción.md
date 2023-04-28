@@ -40,8 +40,16 @@ Una vez que tienes una copia del repositorio en tu máquina local, puedes realiz
 Esperamos que esta guía te haya sido útil para contribuir al repositorio. ¡Gracias por tu ayuda! Si tienes alguna pregunta, no dudes en preguntarnos.
 
 ### Enlaces de ayuda
-
+https://github.com/Sauronato/AGOTSpanish/wiki/Como-contribuir-a-la-traducci%C3%B3n/_history
 Si necesitas ayuda a la hora de conocer como funciona la estructura que siguen los archivos de traducción del mod puedes consultar estos enlaces:
 * [Guía Traducciones de CK3](https://ck3.paradoxwikis.com/Localization)
 
 También puedes contactar con nosotros ante cualquier duda
+
+## Estructura del repositorio
+
+Hemos dividido este repositorio en varias partes, las que son del mod están en el directorio `C`. Las otras solo deben de ser cambiados por los administradores del repositorio y se rechazara cualquier Pull Request que pida cambiar algo en ellos.
+
+![image](https://user-images.githubusercontent.com/54809089/235146739-ace4091a-d1f7-430a-94f3-92a2b9f02085.png)
+
+Si no sabes como encontrar un archivo en especifico nosotros recomendamos buscar por nombre, para ello necesitaras algún visor externo como Visual Studio Code en el cual puedas buscar nombres en todo un directorio. Aunque también esta la opción de ir buscándolos en el propio GitHub
