@@ -13,6 +13,10 @@ Primero, debes hacer un fork del repositorio en tu cuenta de GitHub. Para ello, 
 
 ¡Listo! Ahora tienes una copia del repositorio en tu cuenta de GitHub.
 
+(Recuerda revisar que esté siempre actualizado tu fork)
+![image](https://user-images.githubusercontent.com/99509190/235195625-aa16c9b5-5e8c-482e-a7ed-f2e94d42cb97.png)
+
+
 ## Paso 2: Utiliza tu copia
 
 Ahora que tienes una copia del repositorio en tu cuenta de GitHub, debes clonar el repositorio en tu máquina local. Para ello, sigue estos pasos:
